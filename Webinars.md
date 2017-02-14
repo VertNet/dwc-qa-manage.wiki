@@ -1,0 +1,42 @@
+# Webinar Preparation Checklist
+
+1. Date and Time
+1. Title
+1. Abstract
+1. Presenter/s (Instructor/s)
+1. Moderator
+1. Links to any relevant pre-reading materials for best experience
+1. Link to how to get the most out of Adobe Connect https://www.idigbio.org/wiki/index.php/Web_Conferencing
+1. Post items 1-7 to iDigBio as a Calendar Announcement. You can post community announcements but not calendar announcements. So, I’ll post this (Deb, that is).
+1. Presenters need to meet in advance of any Webinar (schedule convenient time). This is to insure all software working as expected, and to check sound. All presenters need to use this link: Test your computer and internet connection using the Adobe Connect Diagnostic Test.
+1. Note to Shari Ellis (well in advance), for setting up the post-webinar surveys. They can be generic, or quite specific (as needed/desired).
+1. Link to post-webinar survey
+1. Written introduction to Webinar (to read at beginning of webinar): introduce self, speaker/s and topic. mention survey and import of survey, how the chat works (change colors), microphones off till end of presentation, headphones best.
+1. Copy and paste relevant links (like to survey) into the chat as appropriate for the webinar.
+1. Communication about webinars to relevant community routes (SPNHC NHCOLL listserve, iDigBio Newsletter, iDigBio listserves, GBIF comms, AAAM, Museum-L, Herbaria-L, SERNEC, Taxacom, ECN listserve, ...)
+1. Post link to recording (add it to Calendar announcement at iDigBio, add it to the Data Mgmt Wiki)
+1. Blog Posts? It would be great to have some folks blogging about these - we can post them at iDigBio, SPNHC, share with GBIF, and others - for reaching a broader audience.
+
+## Example Webinar announcement template
+**First 2017 DMIG webinar**
+
+Tuesday Feb 7 @ 1 EST
+
+**Darwin Core Hour: Introduction**
+
+**Series Abstract**
+Darwin Core has become a broadly used standard for biodiversity data sharing since its inception as a standard by the organization Biodiversity Information Standards (TDWG) in 2009. Despite, or because of, its popularity, people trying to use the standard continue to have questions about how to use Darwin Core and associated extensions such as Audubon Core, Resource Relationship, and Measurement Or Fact. This webinar series looks at open questions related to Darwin Core. Though the topic is broad, individual chapters in the series will focus on specific topics to any adequate level of depth. We encourage people to bring questions and to have open discussions in each webinar. Feel welcome to contribute topics of interest for future series and your questions. (Where should this be done?)
+
+**Chapter Abstract**
+In this first webinar in the Darwin Core Hour series, the basics of how Darwin Core functions in the biodiversity community as a dynamic standard will be covered. Topics will include what the standard consists of, how to use it, how it can be changed, sources of information, and where to go for help.  
+_Presenter_: John Wieczorek  
+_Moderators_: Deborah Paul and Shelley James
+
+**Links to relevant pre-reading materials for best experience**  
+http://rs.tdwg.org/dwc/  
+http://rs.tdwg.org/dwc/terms/  
+GBIF Darwin Core Archive, How-to Guide (http://www.gbif.org/resource/80636) 
+
+**Link to how to get the most out of Adobe Connect**  
+https://www.idigbio.org/wiki/index.php/Web_Conferencing  
+Please **use headsets** for best experience.
