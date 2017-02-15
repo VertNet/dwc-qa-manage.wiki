@@ -1,5 +1,3 @@
-# Webinar Preparation Checklist
-
 1. Date and Time
 1. Title
 1. Abstract
