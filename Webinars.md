@@ -18,17 +18,15 @@
 1. Blog Posts? It would be great to have some folks blogging about these - we can post them at iDigBio, SPNHC, share with GBIF, and others - for reaching a broader audience.
 
 ## Example Webinar announcement template
-**First 2017 DMIG webinar**
 
+**Darwin Core Hour: Introduction**  
 Tuesday Feb 7 @ 1 EST
 
-**Darwin Core Hour: Introduction**
+**Series Abstract**  
+Darwin Core has become a broadly-used standard for biodiversity data sharing since its inception as a standard by the organization Biodiversity Information Standards (TDWG) in 2009. Despite, or because of, its popularity, people trying to use the standard continue to have questions about how to use Darwin Core and associated extensions. This webinar series looks at open questions related to Darwin Core. Though the topic is broad, individual chapters in the series will focus on specific topics to any adequate level of depth. **We encourage people to bring or [submit](https://tinyurl.com/zja2muz) questions and to have open discussions in each webinar**. 
 
-**Series Abstract**
-Darwin Core has become a broadly used standard for biodiversity data sharing since its inception as a standard by the organization Biodiversity Information Standards (TDWG) in 2009. Despite, or because of, its popularity, people trying to use the standard continue to have questions about how to use Darwin Core and associated extensions such as Audubon Core, Resource Relationship, and Measurement Or Fact. This webinar series looks at open questions related to Darwin Core. Though the topic is broad, individual chapters in the series will focus on specific topics to any adequate level of depth. We encourage people to bring questions and to have open discussions in each webinar. Feel welcome to contribute topics of interest for future series and your questions. (Where should this be done?)
-
-**Chapter Abstract**
-In this first webinar in the Darwin Core Hour series, the basics of how Darwin Core functions in the biodiversity community as a dynamic standard will be covered. Topics will include what the standard consists of, how to use it, how it can be changed, sources of information, and where to go for help.  
+**Chapter Abstract**  
+In this next webinar in the Darwin Core Hour series, we will take a look at the list of Darwin Core terms that are recommended to be populated by values from controlled vocabularies. For some of these terms (e.g., dcterms:type, basisOfRecord, etc.), we will look at how they are used in practice, how that differs from the recommendations, what the consequences might be of not following controlled vocabularies, and the converse - what might be the consequences of not doing so. Finally, we will discuss distinct types of solutions for community controlled vocabulary management.  
 _Presenter_: John Wieczorek  
 _Moderators_: Deborah Paul and Shelley James
 
