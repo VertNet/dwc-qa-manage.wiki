@@ -5,14 +5,15 @@
 1. Moderator
 1. Links to any relevant pre-reading materials for best experience
 1. Link to how to get the most out of Adobe Connect https://www.idigbio.org/wiki/index.php/Web_Conferencing
-1. Post items 1-7 to iDigBio as a Calendar Announcement. You can post community announcements but not calendar announcements. So, I’ll post this (Deb, that is).
-1. Presenters need to meet in advance of any Webinar (schedule convenient time). This is to insure all software working as expected, and to check sound. All presenters need to use this link: Test your computer and internet connection using the Adobe Connect Diagnostic Test.
+1. Post items 1-7 to iDigBio as a Calendar Announcement. You (anyone) can post community announcements but not calendar announcements. So, I’ll post this (Deb, that is).
+1. Presenters need to meet in advance of any Webinar (schedule convenient time). This is to insure all software working as expected, and to check sound. All presenters need to use this link: Test your computer and internet connection using the [Adobe Connect Diagnostic Test](http://idigbio.adobeconnect.com/common/help/en/support/meeting_test.htm).
 1. Note to Shari Ellis (well in advance), for setting up the post-webinar surveys. They can be generic, or quite specific (as needed/desired).
-1. Link to post-webinar survey
-1. Written introduction to Webinar (to read at beginning of webinar): introduce self, speaker/s and topic. mention survey and import of survey, how the chat works (change colors), microphones off till end of presentation, headphones best.
+1. Link to post-webinar survey - use tiny URLs (better for putting in presentations)
+1. Written introduction to Webinar (to read at beginning of webinar): introduce self, speaker/s and topic. mention survey and import of survey, how the chat works (change colors), microphones off till end of presentation, headphones best, etc.
 1. Copy and paste relevant links (like to survey) into the chat as appropriate for the webinar.
-1. Communication about webinars to relevant community routes (SPNHC NHCOLL listserve, iDigBio Newsletter, iDigBio listserves, GBIF comms, AAAM, Museum-L, Herbaria-L, SERNEC, Taxacom, ECN listserve, ...)
+1. Communication about webinars to relevant community routes (SPNHC NHCOLL listserve, iDigBio Newsletter, iDigBio listserves, TDWG, GBIF comms, AAAM, Museum-L, Herbaria-L, SERNEC, Taxacom, ECN listserve, ...)
 1. Post link to recording (add it to Calendar announcement at iDigBio, add it to the Data Mgmt Wiki)
+Recordings are also being rendered for the [iDigBio Vimeo Darwin Core Hour Album](https://vimeo.com/album/4407185), in mp4 format to increase accessibility.
 1. Blog Posts? It would be great to have some folks blogging about these - we can post them at iDigBio, SPNHC, share with GBIF, and others - for reaching a broader audience.
 
 ## Example Webinar announcement template
