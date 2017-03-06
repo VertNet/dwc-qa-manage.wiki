@@ -7,7 +7,7 @@
 1. Link to how to get the most out of Adobe Connect https://www.idigbio.org/wiki/index.php/Web_Conferencing
 1. Post items 1-7 to iDigBio as a Calendar Announcement. You (anyone) can post community announcements but not calendar announcements. So, I’ll post this (Deb, that is).
 1. Presenters need to meet in advance of any Webinar (schedule convenient time). This is to insure all software working as expected, and to check sound. All presenters need to use this link: Test your computer and internet connection using the [Adobe Connect Diagnostic Test](http://idigbio.adobeconnect.com/common/help/en/support/meeting_test.htm).
-1. [DwC Hour Team Collaborative Notes from Webinars:](https://docs.google.com/document/d/1S_MzK5qhZVxGRNYDp6aslA2jZ-zo6m-KufLBqvc9IFY/edit#)
+1. [DwC Hour Team Collaborative Notes from Webinars](https://docs.google.com/document/d/1S_MzK5qhZVxGRNYDp6aslA2jZ-zo6m-KufLBqvc9IFY/edit#)
 1. Note to Shari Ellis (well in advance), for setting up the post-webinar surveys. They can be generic, or quite specific (as needed/desired).
 1. Link to post-webinar survey - use tiny URLs (better for putting in presentations)
 1. Written introduction to Webinar (to read at beginning of webinar): introduce self, speaker/s and topic. mention survey and import of survey, how the chat works (change colors), microphones off till end of presentation, headphones best, etc.
