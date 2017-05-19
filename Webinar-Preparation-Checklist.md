@@ -28,11 +28,12 @@
    9. Herbaria-L email to post to list herbaria@NACSE.ORG
       1. to subscribe https://www.nacse.org/mailman/listinfo/herbaria
    10. SERNEC send email to list SERNEC@LISTSERV.UTK.EDU
-      1. subscribe here http://listserv.utk.edu/cgi-bin/wa?SUBED1=sernec&A=1
+       1. to subscribe http://listserv.utk.edu/cgi-bin/wa?SUBED1=sernec&A=1
    11. Taxacom send email to taxacom@mailman.nhm.ku.edu 
        1. to subscribe http://mailman.nhm.ku.edu/cgi-bin/mailman/listinfo/taxacom
-   12. Entomological Collections Network (ECN) 
-   13. BITC 
+   12. Entomological Collections Network (ECN) send email to ECN-L@LISTSERV.UNL.EDU
+       1. to subscribe http://listserv.unl.edu/cgi-bin/wa?SUBED1=ECN-L&A=1
+   13. BITC send email request to Town Peterson town AT ku DOT edu
 
 1. Post link to recording (add it to Calendar announcement at iDigBio, add it to the Data Mgmt Wiki)
 Recordings are also being rendered for the [iDigBio Vimeo Darwin Core Hour Album](https://vimeo.com/album/4407185), in mp4 format to increase accessibility.
