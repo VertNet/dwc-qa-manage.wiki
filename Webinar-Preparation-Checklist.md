@@ -13,6 +13,27 @@
 1. Written introduction to Webinar (to read at beginning of webinar): introduce self, speaker/s and topic. mention survey and import of survey, how the chat works (change colors), microphones off till end of presentation, headphones best, etc.
 1. Copy and paste relevant links (like to survey) into the chat as appropriate for the webinar.
 1. Communication about webinars to relevant community routes (SPNHC NHCOLL listserve, iDigBio Newsletter, iDigBio listserves, TDWG, GBIF comms, AAAM, Museum-L, Herbaria-L, SERNEC, Taxacom, ECN listserve, ...)
+   1. SPNHC NHCOLL send email to nhcoll-l@mailman.yale.edu
+      1. To subscribe via the World Wide Web, visit http://mailman.yale.edu/mailman/listinfo/nhcoll-l 
+   2. iDigBio Newsletter, send note to Molly Phillips mphillips AT flmnh DOT ufl DOT edu AND / OR Send Molly link to iDigBio Calendar Announcement
+   3. To relevant [iDigBio listserves](https://www.idigbio.org/wiki/index.php/IDigBio_Listservs)
+      1. Deb has sent to all, but in general, sending to the main idigbio list serve reaches most. Use judgement based on topic.
+   4. TWDG and TDWG content: see http://lists.tdwg.org/mailman/listinfo
+   5. GBIF communication team (aka GBIF comms) send email to comms@gbif.org
+   6. GBIF BID Community Send Bid-community mailing list submissions to bid-community@lists.gbif.org
+      1. to subscribe http://lists.gbif.org/mailman/listinfo/bid-community
+   7. CSAAM? perhaps need to send to this list too https://www.collectionsstewardship.org/listserve
+   8. MUSEUM-L email to post to list MUSEUM-L@HOME.EASE.LSOFT.COM
+      1. to subscribe http://home.ease.lsoft.com/scripts/wa-HOME.exe?SUBED1=MUSEUM-L&A=1
+   9. Herbaria-L email to post to list herbaria@NACSE.ORG
+      1. to subscribe https://www.nacse.org/mailman/listinfo/herbaria
+   10. SERNEC send email to list SERNEC@LISTSERV.UTK.EDU
+      1. subscribe here http://listserv.utk.edu/cgi-bin/wa?SUBED1=sernec&A=1
+   11. Taxacom send email to taxacom@mailman.nhm.ku.edu 
+       1. to subscribe http://mailman.nhm.ku.edu/cgi-bin/mailman/listinfo/taxacom
+   12. Entomological Collections Network (ECN) 
+   13. BITC 
+
 1. Post link to recording (add it to Calendar announcement at iDigBio, add it to the Data Mgmt Wiki)
 Recordings are also being rendered for the [iDigBio Vimeo Darwin Core Hour Album](https://vimeo.com/album/4407185), in mp4 format to increase accessibility.
 1. Blog Posts? It would be great to have some folks blogging about these - we can post them at iDigBio, SPNHC, share with GBIF, and others - for reaching a broader audience.
