@@ -67,3 +67,23 @@ GBIF Darwin Core Archive, How-to Guide (http://www.gbif.org/resource/80636)
 **Link to how to get the most out of Adobe Connect**  
 https://www.idigbio.org/wiki/index.php/Web_Conferencing  
 Please **use headsets** for best experience.
+
+## Example Webinar Introduction Script
+
+Hi everyone, I’d like to start with a few logistics.
+* Please do use the chat to communicate – and note the top right drop-down (hamburger) menu in the chat pod – you can change your chat text color for readability! Please jot down your insights as we go through this webinar. We thrive on your input.
+* We invite you to join us in sharing our affiliations or roles in the biodiversity data community. In the Attendees Pod, top right drop-down (hamburger) menu, if you select “Edit My Info” you can add your affiliation, or role, after your name -  to help facilitate conversation and build professional connections.
+* We will turn on participant microphones at the end of the presentations. 
+* For best webinar experience: please use headsets if you have them, and note you can use the status drop-down at the top right of your menu bar to raise your hand, applause, or suggest someone talk louder or softer.
+* Some of you with lower bandwidth may experience delays between what you are seeing and what you are hearing. We are taking this into account with the presentation style.
+* Key links are provided in the top of the chat to the webinar announcement, the Darwin Core Input Form, and our Post-Webinar Survey – which we need you to take before you leave today – our surveys help us meet your needs and make it so we don’t need to require webinar registration for participants – and for reporting the NSF. We are recording (starting in just a second), and the link to the recording will be added to the webinar announcement and Darwin core hour wiki later today. Now, let’s get started 
+
+//START START START RECORDING!!!
+
+Hi Everyone,
+I’m __name__, __title__, here with my co-moderator __name__, __title__ and today’s speakers __name__, __title__, and __name__, __title__. We’d like to welcome you to the __nth__ Darwin Core Hour Webinar: __webinar_title__.
+We are so pleased to have you with us today. One of our main goals in putting this webinar series and resources together is to encourage and enhance more integrated and direct collaborations between the biodiversity data and collections community together with the standards and software communities. I have a brief introduction to this DarwinCore Hour webinar series and some of the tools that we’ve prepared for your enriched DarwinCore experience and I’ll walk you through that now, before turning it over to our presenters. Please remember, your participation is vital to the evolution of biodiversity data standards and their fitness-for-use. All of us can contribute to the lineup of future Darwin Core Hour webinars, ask and answer questions, and see documented responses via the Darwin Core Input Form. 
+
+(script for DwC Hour series not yet written, slides provided here: https://docs.google.com/presentation/d/1ueSm66PgJGyZQ4lmIlCr8E_TxBnTbJGnw5LSiYQntxY/)
+
+__presenter_name__, take it away!
