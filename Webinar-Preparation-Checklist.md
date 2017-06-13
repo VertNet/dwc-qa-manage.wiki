@@ -18,7 +18,10 @@
    1. Includes getting input from the presenters on any questions they'd like to include.
 1. Link to post-webinar survey - use tiny URLs (better for putting in presentations)
 1. Written introduction to Webinar (to read at beginning of webinar): introduce self, speaker/s and topic. mention survey and import of survey, how the chat works (change colors), microphones off till end of presentation, headphones best, etc.
-1. Copy and paste relevant links (like to survey) into the chat as appropriate for the webinar.
+1. Prepare AdobeConnect environment for current webinar iteration.
+   1. Copy and paste relevant links (like to survey) into the chat as appropriate for the webinar.
+   2. Update AdobeConnect pod headings to reflect current DwC Hour iteration.
+   3. Ensure AdobeConnect layouts available reflect presentation needs (e.g. large presenter video pod for Q&A, screenshare pod for presentation).
 1. Communication about webinars to relevant community routes (SPNHC NHCOLL listserve, iDigBio Newsletter, iDigBio listserves, TDWG, GBIF comms, AAAM, Museum-L, Herbaria-L, SERNEC, Taxacom, ECN listserve, ...)
    1. SPNHC NHCOLL send email to nhcoll-l@mailman.yale.edu
       1. To subscribe via the World Wide Web, visit http://mailman.yale.edu/mailman/listinfo/nhcoll-l 
