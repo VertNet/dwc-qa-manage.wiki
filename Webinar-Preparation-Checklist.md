@@ -48,6 +48,8 @@
 1. Post link to recording (add it to Calendar announcement at iDigBio, add it to the Data Mgmt Wiki)
 Recordings are also being rendered for the [iDigBio Vimeo Darwin Core Hour Album](https://vimeo.com/album/4407185), in mp4 format to increase accessibility.
 1. Blog Posts? It would be great to have some folks blogging about these - we can post them at iDigBio, SPNHC, share with GBIF, and others - for reaching a broader audience.
+1. Be sure to record a transcript of the chat box from the webinar!
+   1. In the chat pod, use hamburger dropdown menu to "Email Chat History"
 
 ## Example Webinar announcement template
 
