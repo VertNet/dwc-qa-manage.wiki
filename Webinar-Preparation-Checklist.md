@@ -77,7 +77,7 @@ Please **use headsets** for best experience.
 
 Hi everyone, I’d like to start with a few logistics.
 * Please do use the chat to communicate – and note the top right drop-down (hamburger) menu in the chat pod – you can change your chat text color for readability! Please jot down your insights as we go through this webinar. We thrive on your input.
-* We invite you to join us in sharing our affiliations or roles in the biodiversity data community. In the Attendees Pod, top right drop-down (hamburger) menu, if you select “Edit My Info” you can add your affiliation, or role, after your name -  to help facilitate conversation and build professional connections.
+* We invite you to join us in sharing your affiliations or roles in the biodiversity data community. In the Attendees Pod, top right drop-down (hamburger) menu, if you select “Edit My Info” you can add your affiliation, or role, after your name -  to help facilitate conversation and build professional connections.
 * We will turn on participant microphones at the end of the presentations. 
 * For best webinar experience: please use headsets if you have them, and note you can use the status drop-down at the top right of your menu bar to raise your hand, applause, or suggest someone talk louder or softer.
 * Some of you with lower bandwidth may experience delays between what you are seeing and what you are hearing. We are taking this into account with the presentation style.
