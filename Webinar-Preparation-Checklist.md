@@ -76,11 +76,10 @@ Please **use headsets** for best experience.
 ## Example Webinar Introduction Script
 
 Hi everyone, I’d like to start with a few logistics.
-* Please do use the chat to communicate – and note the top right drop-down (hamburger) menu in the chat pod – you can change your chat text color for readability! Please jot down your insights as we go through this webinar. We thrive on your input.
-* We invite you to join us in sharing your affiliations or roles in the biodiversity data community. In the Attendees Pod, top right drop-down (hamburger) menu, if you select “Edit My Info” you can add your affiliation, or role, after your name -  to help facilitate conversation and build professional connections.
+* Please do use the chat to communicate – and note the top right drop-down (hamburger) menu in the chat pod – you can change your chat text color for readability! Please jot down your insights and questions as we go through this webinar. We thrive on your input.
 * We will turn on participant microphones at the end of the presentations. 
 * For best webinar experience: please use headsets if you have them, and note you can use the status drop-down at the top right of your menu bar to raise your hand, applause, or suggest someone talk louder or softer.
-* Some of you with lower bandwidth may experience delays between what you are seeing and what you are hearing. We are taking this into account with the presentation style.
+* Some of you with lower bandwidth may experience delays between what you are seeing and what you are hearing. We are taking this into account with the presentation style, but if you hover over the video feeds, you can close the video feed locally to conserve the bandwidth for the presentation.
 * Key links are provided in the top of the chat to the webinar announcement, the Darwin Core Input Form, and our Post-Webinar Survey – which we need you to take before you leave today – our surveys help us meet your needs and make it so we don’t need to require webinar registration for participants – and for reporting the NSF. We are recording (starting in just a second), and the link to the recording will be added to the webinar announcement and Darwin core hour wiki later today. Now, let’s get started 
 
 //START START START RECORDING!!!
