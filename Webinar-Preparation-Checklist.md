@@ -11,6 +11,7 @@
    1. All above items (date, time, title, abstract, presenter information, relevant links, moderator) and adobe connect help link.
       1. Link to how to get the most out of Adobe Connect https://www.idigbio.org/wiki/index.php/Web_Conferencing
       1. You (anyone) can post community announcements but not calendar announcements. So, I’ll post this (Deb, that is).
+   2. Add Calendar Announcement Link to the [Webinars Wiki](https://github.com/tdwg/dwc-qa/wiki/Webinars).
 1. Schedule Sound Check: presenters need to meet in advance of any Webinar (schedule convenient time). This is to insure all software working as expected, and to check sound. 
    1. All presenters need to use this link: Test your computer and internet connection using the [Adobe Connect Diagnostic Test](http://idigbio.adobeconnect.com/common/help/en/support/meeting_test.htm).
 1. [DwC Hour Team Collaborative Notes from Webinars](https://docs.google.com/document/d/1S_MzK5qhZVxGRNYDp6aslA2jZ-zo6m-KufLBqvc9IFY/edit#)
@@ -45,11 +46,15 @@
        1. to subscribe http://listserv.unl.edu/cgi-bin/wa?SUBED1=ECN-L&A=1
    13. BITC send email request to Town Peterson town AT ku DOT edu
 
+### After the Webinar
 1. Post link to recording (add it to Calendar announcement at iDigBio, add it to the Data Mgmt Wiki)
 Recordings are also being rendered for the [iDigBio Vimeo Darwin Core Hour Album](https://vimeo.com/album/4407185), in mp4 format to increase accessibility.
-1. Blog Posts? It would be great to have some folks blogging about these - we can post them at iDigBio, SPNHC, share with GBIF, and others - for reaching a broader audience.
-1. Be sure to record a transcript of the chat box from the webinar!
+2. Blog Posts? It would be great to have some folks blogging about these - we can post them at iDigBio, SPNHC, share with GBIF, and others - for reaching a broader audience.
+3. Be sure to record a transcript of the chat box from the webinar!
    1. In the chat pod, use hamburger dropdown menu to "Email Chat History"
+4. Someone needs to render an mp4 version of the Adobe Connect recording, for linking on the [Webinars Wiki](https://github.com/tdwg/dwc-qa/wiki/Webinars).
+5. Upload the talk (preferably a copy - to avoid deletion) in the folder: [DarwinCoreHour-SharedFolder](https://drive.google.com/drive/folders/0B0Rlroh4mbthdnNqbjB6OXlhcE0)
+6. Store the post-webinar survey feedback in ? - this is to be decided.
 
 ## Example Webinar announcement template
 
