@@ -54,7 +54,7 @@ Recordings are also being rendered for the [iDigBio Vimeo Darwin Core Hour Album
    1. In the chat pod, use hamburger dropdown menu to "Email Chat History"
 4. Someone needs to render an mp4 version of the Adobe Connect recording, for linking on the [Webinars Wiki](https://github.com/tdwg/dwc-qa/wiki/Webinars).
 5. Upload the talk (preferably a copy - to avoid deletion) in the folder: [DarwinCoreHour-SharedFolder](https://drive.google.com/drive/folders/0B0Rlroh4mbthdnNqbjB6OXlhcE0)
-6. Store the post-webinar survey feedback in ? - this is to be decided.
+6. Store the post-webinar survey feedback in this [webinar surveys folder](https://github.com/VertNet/dwc-qa-manage/tree/master/webinar-surveys).
 
 ## Example Webinar announcement template
 
